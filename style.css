@@ -5351,3 +5351,50 @@ body.tracking-open {
 #serviceMap[hidden] {
   display: none !important;
 }
+/* Guidance messages for better usability */
+.form-guidance,
+.map-guidance {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    margin: 0 0 14px;
+    border: 1px solid #D7E3F0;
+    border-radius: 12px;
+    background: #EEF4FA;
+}
+
+.form-guidance-icon,
+.map-guidance > span {
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--deep-navy);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.form-guidance p,
+.map-guidance p {
+    margin: 0;
+    color: var(--steel-navy);
+    font-size: 10px;
+    line-height: 1.55;
+}
+
+.form-guidance strong,
+.map-guidance strong {
+    color: var(--deep-navy);
+}
+
+.map-guidance {
+    margin-bottom: 10px;
+}
+
+.leaflet-interactive {
+    cursor: pointer;
+}
